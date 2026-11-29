@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:50:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, nov 29. mood.</title>
+      <link>https://duk.fun/s/daily-2026-11-29.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-11-29.html</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes/thumbs/66_mood_reply.webp&quot; alt=&quot;The duck has his rump in the air and face tucked near the floor on an ugly lime background. Caption: mood.&quot;&gt;&lt;/p&gt;&lt;p&gt;The duck has his rump in the air and face tucked near the floor on an ugly lime background. Caption: mood.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-11-29.jpg" length="49254" type="image/jpeg"/>
+    </item>
     <item>
       <title>twister. everyone fell over. he started on the floor. $duk</title>
       <link>https://duk.fun/s/clips2-116_started_on_the_floor.html</link>
