@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, nov 30. the lp gets burned.</title>
+      <link>https://duk.fun/s/daily-2026-11-30.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-11-30.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes/thumbs/34_lp_gets_burned.webp&quot; alt=&quot;A large LP receipt burns beside the pool while DUK floats in the water.&quot;&gt;&lt;/p&gt;&lt;p&gt;A large LP receipt burns beside the pool while DUK floats in the water.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-11-30.jpg" length="73674" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, nov 29. mood.</title>
       <link>https://duk.fun/s/daily-2026-11-29.html</link>

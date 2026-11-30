@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-11-30",
+      "src": "assets/memes/34_lp_gets_burned.png",
+      "thumb": "assets/memes/thumbs/34_lp_gets_burned.webp",
+      "title": "the lp gets burned.",
+      "alt": "A large LP receipt burns beside the pool while DUK floats in the water."
+    },
+    {
       "date": "2026-11-29",
       "src": "assets/memes/66_mood_reply.png",
       "thumb": "assets/memes/thumbs/66_mood_reply.webp",
