@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, dec 1. new year. new me.</title>
+      <link>https://duk.fun/s/daily-2026-12-01.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-12-01.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes3/thumbs/180_new_year_new_me.webp&quot; alt=&quot;Two side by side photos labelled 2026 me and 2027 me. In both, DUK is lying flat on the floor in the exact same duk pose with the exact same face. Caption: new year. new me.&quot;&gt;&lt;/p&gt;&lt;p&gt;Two side by side photos labelled 2026 me and 2027 me. In both, DUK is lying flat on the floor in the exact same duk pose with the exact same face. Caption: new year. new me.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-12-01.jpg" length="73312" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, nov 30. the lp gets burned.</title>
       <link>https://duk.fun/s/daily-2026-11-30.html</link>

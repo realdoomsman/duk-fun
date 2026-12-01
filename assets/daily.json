@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-01",
+      "src": "assets/memes3/180_new_year_new_me.png",
+      "thumb": "assets/memes3/thumbs/180_new_year_new_me.webp",
+      "title": "new year. new me.",
+      "alt": "Two side by side photos labelled 2026 me and 2027 me. In both, DUK is lying flat on the floor in the exact same duk pose with the exact same face. Caption: new year. new me."
+    },
+    {
       "date": "2026-11-30",
       "src": "assets/memes/34_lp_gets_burned.png",
       "thumb": "assets/memes/thumbs/34_lp_gets_burned.webp",
