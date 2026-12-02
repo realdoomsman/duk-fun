@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-02",
+      "src": "assets/memes2/154_q_same_position.png",
+      "thumb": "assets/memes2/thumbs/154_q_same_position.webp",
+      "title": "different problems. same position.",
+      "alt": "Quote card: different problems. same position. Three small DUKs lie in the same pose along the bottom."
+    },
+    {
       "date": "2026-12-01",
       "src": "assets/memes3/180_new_year_new_me.png",
       "thumb": "assets/memes3/thumbs/180_new_year_new_me.webp",

@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, dec 2. different problems. same position.</title>
+      <link>https://duk.fun/s/daily-2026-12-02.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-12-02.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes2/thumbs/154_q_same_position.webp&quot; alt=&quot;Quote card: different problems. same position. Three small DUKs lie in the same pose along the bottom.&quot;&gt;&lt;/p&gt;&lt;p&gt;Quote card: different problems. same position. Three small DUKs lie in the same pose along the bottom.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-12-02.jpg" length="69457" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, dec 1. new year. new me.</title>
       <link>https://duk.fun/s/daily-2026-12-01.html</link>
