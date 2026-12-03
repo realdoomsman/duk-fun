@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, dec 3. duk. / duk. / duk. / duk.</title>
+      <link>https://duk.fun/s/daily-2026-12-03.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-12-03.html</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes2/thumbs/122_tweet_greeting.webp&quot; alt=&quot;A crude tweet thread: @justdukfun posts duk. and three egg accounts reply duk., duk. and duk. The whole conversation is the greeting.&quot;&gt;&lt;/p&gt;&lt;p&gt;A crude tweet thread: @justdukfun posts duk. and three egg accounts reply duk., duk. and duk. The whole conversation is the greeting.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-12-03.jpg" length="82342" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, dec 2. different problems. same position.</title>
       <link>https://duk.fun/s/daily-2026-12-02.html</link>
