@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-04",
+      "src": "assets/memes/70_anyway.png",
+      "thumb": "assets/memes/thumbs/70_anyway.webp",
+      "title": "anyway.",
+      "alt": "A vacant duck sits on a pink inflatable ring, ignoring everything. Caption: anyway."
+    },
+    {
       "date": "2026-12-03",
       "src": "assets/memes2/122_tweet_greeting.png",
       "thumb": "assets/memes2/thumbs/122_tweet_greeting.webp",
