@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "src": "assets/memes/38_pool_day.png",
+      "thumb": "assets/memes/thumbs/38_pool_day.webp",
+      "title": "pool day.",
+      "alt": "A huge blank-faced duck floats on a badly drawn pink inflatable ring in blue pool water."
+    },
+    {
       "date": "2026-12-04",
       "src": "assets/memes/70_anyway.png",
       "thumb": "assets/memes/thumbs/70_anyway.webp",
