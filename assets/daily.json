@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-07",
+      "src": "assets/memes2/159_q_duk_season.png",
+      "thumb": "assets/memes2/thumbs/159_q_duk_season.webp",
+      "title": "it's duk season.",
+      "alt": "Quote card: it's duk season. Red candles rain down over a small DUK lying flat."
+    },
+    {
       "date": "2026-12-06",
       "src": "assets/memes/04_the_ex.png",
       "thumb": "assets/memes/thumbs/04_the_ex.webp",
