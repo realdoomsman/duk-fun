@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, dec 8. total: still here.</title>
+      <link>https://duk.fun/s/daily-2026-12-08.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-12-08.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes2/thumbs/126_receipt_day.webp&quot; alt=&quot;DUK stands next to a receipt as tall as the image: red candles, liquidation notice, rent, an ex texting u up, monday and a kol gm, all DUCKED. unduckable: 0. total: still here.&quot;&gt;&lt;/p&gt;&lt;p&gt;DUK stands next to a receipt as tall as the image: red candles, liquidation notice, rent, an ex texting u up, monday and a kol gm, all DUCKED. unduckable: 0. total: still here.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-12-08.jpg" length="76653" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, dec 7. it&#x27;s duk season.</title>
       <link>https://duk.fun/s/daily-2026-12-07.html</link>
