@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, dec 9. muted.</title>
+      <link>https://duk.fun/s/daily-2026-12-09.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-12-09.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes/thumbs/74_group_chat_panic.webp&quot; alt=&quot;A crowded group chat fills with guys?, it is over, sell???, wake up and why is duk lying down. DUK has muted it from the floor.&quot;&gt;&lt;/p&gt;&lt;p&gt;A crowded group chat fills with guys?, it is over, sell???, wake up and why is duk lying down. DUK has muted it from the floor.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-12-09.jpg" length="64557" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, dec 8. total: still here.</title>
       <link>https://duk.fun/s/daily-2026-12-08.html</link>
