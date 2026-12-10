@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-10",
+      "src": "assets/memes/43_not_a_price_floor.png",
+      "thumb": "assets/memes/thumbs/43_not_a_price_floor.webp",
+      "title": "deeper pool. not a price floor.",
+      "alt": "A red price chart still crashes above a deeper pool. DUK floats in the pool; the caption explicitly says this is not a price floor."
+    },
+    {
       "date": "2026-12-09",
       "src": "assets/memes/74_group_chat_panic.png",
       "thumb": "assets/memes/thumbs/74_group_chat_panic.webp",
