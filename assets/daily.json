@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-13",
+      "src": "assets/memes2/130_nature_herd.png",
+      "thumb": "assets/memes2/thumbs/130_nature_herd.webp",
+      "title": "the herd panics. the duk does not.",
+      "alt": "Nature documentary still: a stampede of stick figures kicks up dust as it runs past, and in the foreground DUK lies completely still. the herd panics. the duk does not."
+    },
+    {
       "date": "2026-12-12",
       "src": "assets/memes3/153_thankful_worksheet.png",
       "thumb": "assets/memes3/thumbs/153_thankful_worksheet.webp",
