@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-14",
+      "src": "assets/memes/78_course_ad.png",
+      "thumb": "assets/memes/thumbs/78_course_ad.webp",
+      "title": "skipped the ad.",
+      "alt": "A loud yellow get-rich course ad costs 999 dollars; two stick-figure gurus wave their arms while DUK lies flat beneath it."
+    },
+    {
       "date": "2026-12-13",
       "src": "assets/memes2/130_nature_herd.png",
       "thumb": "assets/memes2/thumbs/130_nature_herd.webp",
