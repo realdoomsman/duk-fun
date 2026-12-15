@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, dec 15. attendance: horizontal.</title>
+      <link>https://duk.fun/s/daily-2026-12-15.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes/thumbs/47_floor_congregation.webp&quot; alt=&quot;Sixteen ducks lie flat in rows like a floor congregation, in varied feathered ducking poses.&quot;&gt;&lt;/p&gt;&lt;p&gt;Sixteen ducks lie flat in rows like a floor congregation, in varied feathered ducking poses.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-12-15.jpg" length="91340" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, dec 14. skipped the ad.</title>
       <link>https://duk.fun/s/daily-2026-12-14.html</link>
