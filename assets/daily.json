@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-17",
+      "src": "assets/memes3/158_leftovers.png",
+      "thumb": "assets/memes3/thumbs/158_leftovers.webp",
+      "title": "thanksgiving leftovers.",
+      "alt": "An open fridge the day after thanksgiving: leftover turkey, half a pie, cranberry sauce, and on the bottom shelf DUK lying flat with a sticky note: leftover from 2017. still here."
+    },
+    {
       "date": "2026-12-16",
       "src": "assets/memes/13_consistent.png",
       "thumb": "assets/memes/thumbs/13_consistent.webp",

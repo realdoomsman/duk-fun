@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, dec 17. thanksgiving leftovers.</title>
+      <link>https://duk.fun/s/daily-2026-12-17.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-12-17.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes3/thumbs/158_leftovers.webp&quot; alt=&quot;An open fridge the day after thanksgiving: leftover turkey, half a pie, cranberry sauce, and on the bottom shelf DUK lying flat with a sticky note: leftover from 2017. still here.&quot;&gt;&lt;/p&gt;&lt;p&gt;An open fridge the day after thanksgiving: leftover turkey, half a pie, cranberry sauce, and on the bottom shelf DUK lying flat with a sticky note: leftover from 2017. still here.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-12-17.jpg" length="91590" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, dec 16. consistent.</title>
       <link>https://duk.fun/s/daily-2026-12-16.html</link>
