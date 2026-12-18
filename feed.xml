@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, dec 18. found exactly where he lay down.</title>
+      <link>https://duk.fun/s/daily-2026-12-18.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-12-18.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes2/thumbs/135_museum_fossil.webp&quot; alt=&quot;A natural history museum display: a stone slab holds a fossil of a duck in THE DUK pose. The label reads ducktus flooris, late bear market, found exactly where he lay down.&quot;&gt;&lt;/p&gt;&lt;p&gt;A natural history museum display: a stone slab holds a fossil of a duck in THE DUK pose. The label reads ducktus flooris, late bear market, found exactly where he lay down.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-12-18.jpg" length="75767" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, dec 17. thanksgiving leftovers.</title>
       <link>https://duk.fun/s/daily-2026-12-17.html</link>
