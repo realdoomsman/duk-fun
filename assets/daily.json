@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "src": "assets/memes/51_floor_ritual.png",
+      "thumb": "assets/memes/thumbs/51_floor_ritual.webp",
+      "title": "no thoughts required.",
+      "alt": "Four differently posed ducks gather around a plain blue pond for floor time. The ritual is only lying flat."
+    },
+    {
       "date": "2026-12-19",
       "src": "assets/memes2/102_so_mad_liquidity.png",
       "thumb": "assets/memes2/thumbs/102_so_mad_liquidity.webp",
