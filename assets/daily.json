@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-22",
+      "src": "assets/memes3/164_december_forecast.png",
+      "thumb": "assets/memes3/thumbs/164_december_forecast.webp",
+      "title": "december forecast: duk season.",
+      "alt": "A crude TV weather card for december: four weekly forecast tiles show red candles falling with snow, each labelled duk. DUK stands below as the presenter. outlook: duk season, light snow."
+    },
+    {
       "date": "2026-12-21",
       "src": "assets/memes/17_floor_strategy.png",
       "thumb": "assets/memes/thumbs/17_floor_strategy.webp",
