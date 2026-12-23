@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, dec 23. you are here.</title>
+      <link>https://duk.fun/s/daily-2026-12-23.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-12-23.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes2/thumbs/139_trail_map.webp&quot; alt=&quot;A park trail map shaped like a price chart: the peak is labelled the top (you bought here) and the bottom has a red you are here dot right where DUK is lying.&quot;&gt;&lt;/p&gt;&lt;p&gt;A park trail map shaped like a price chart: the peak is labelled the top (you bought here) and the bottom has a red you are here dot right where DUK is lying.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-12-23.jpg" length="61909" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, dec 22. december forecast: duk season.</title>
       <link>https://duk.fun/s/daily-2026-12-22.html</link>

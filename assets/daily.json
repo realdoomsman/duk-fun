@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-23",
+      "src": "assets/memes2/139_trail_map.png",
+      "thumb": "assets/memes2/thumbs/139_trail_map.webp",
+      "title": "you are here.",
+      "alt": "A park trail map shaped like a price chart: the peak is labelled the top (you bought here) and the bottom has a red you are here dot right where DUK is lying."
+    },
+    {
       "date": "2026-12-22",
       "src": "assets/memes3/164_december_forecast.png",
       "thumb": "assets/memes3/thumbs/164_december_forecast.webp",
