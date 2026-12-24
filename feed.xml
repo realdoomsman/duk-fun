@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, dec 24. market events, ranked.</title>
+      <link>https://duk.fun/s/daily-2026-12-24.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-12-24.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes2/thumbs/106_tier_list.webp&quot; alt=&quot;A tier list of market and life events where every single tier label just says duk: candles, liquidations, rent, alarms, texts, taxes, rugs, unlocks, and DUK himself in the bottom row.&quot;&gt;&lt;/p&gt;&lt;p&gt;A tier list of market and life events where every single tier label just says duk: candles, liquidations, rent, alarms, texts, taxes, rugs, unlocks, and DUK himself in the bottom row.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-12-24.jpg" length="83389" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, dec 23. you are here.</title>
       <link>https://duk.fun/s/daily-2026-12-23.html</link>
