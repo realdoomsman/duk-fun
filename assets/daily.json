@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "src": "assets/memes/55_membership_card.png",
+      "thumb": "assets/memes/thumbs/55_membership_card.webp",
+      "title": "proof of duk.",
+      "alt": "A crude DUK club membership card lists member since first candle and status flat beside a duck in the protective floor pose."
+    },
+    {
       "date": "2026-12-24",
       "src": "assets/memes2/106_tier_list.png",
       "thumb": "assets/memes2/thumbs/106_tier_list.webp",

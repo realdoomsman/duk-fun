@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, dec 25. proof of duk.</title>
+      <link>https://duk.fun/s/daily-2026-12-25.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2026-12-25.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes/thumbs/55_membership_card.webp&quot; alt=&quot;A crude DUK club membership card lists member since first candle and status flat beside a duck in the protective floor pose.&quot;&gt;&lt;/p&gt;&lt;p&gt;A crude DUK club membership card lists member since first candle and status flat beside a duck in the protective floor pose.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2026-12-25.jpg" length="62380" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, dec 24. market events, ranked.</title>
       <link>https://duk.fun/s/daily-2026-12-24.html</link>
