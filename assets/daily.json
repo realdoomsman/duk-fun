@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-29",
+      "src": "assets/memes2/111_museum_painting.png",
+      "thumb": "assets/memes2/thumbs/111_museum_painting.webp",
+      "title": "he did not get up for the opening.",
+      "alt": "A museum gallery: DUK lying flat hangs in a gold frame behind velvet ropes, stick-figure visitors stare at it, and the placard reads the duk, 2017 to present, duck on floor."
+    },
+    {
       "date": "2026-12-25",
       "src": "assets/memes/55_membership_card.png",
       "thumb": "assets/memes/thumbs/55_membership_card.webp",
