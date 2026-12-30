@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-30",
+      "src": "assets/memes/59_getting_started.png",
+      "thumb": "assets/memes/thumbs/59_getting_started.webp",
+      "title": "welcome. get down.",
+      "alt": "A three-step welcome guide shows an upright duck, a side-view duck lowering himself, and a top-down duck settled on the floor."
+    },
+    {
       "date": "2026-12-29",
       "src": "assets/memes2/111_museum_painting.png",
       "thumb": "assets/memes2/thumbs/111_museum_painting.webp",
