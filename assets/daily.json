@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "src": "assets/memes/25_trading_desk.png",
+      "thumb": "assets/memes/thumbs/25_trading_desk.webp",
+      "title": "risk management.",
+      "alt": "Six trading monitors all show crashing red charts. DUK hides on the floor beneath the entire desk, seen from above."
+    },
+    {
       "date": "2026-12-30",
       "src": "assets/memes/59_getting_started.png",
       "thumb": "assets/memes/thumbs/59_getting_started.webp",
