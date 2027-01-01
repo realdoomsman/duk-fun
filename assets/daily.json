@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "src": "assets/memes3/173_year_in_review.png",
+      "thumb": "assets/memes3/thumbs/173_year_in_review.webp",
+      "title": "year in review: ducked 365 times.",
+      "alt": "A big year in review card: 2026. times ducked: 365. times unduckable: 0. times got back up: 365. face changed: no. DUK lies flat underneath it."
+    },
+    {
       "date": "2026-12-31",
       "src": "assets/memes/25_trading_desk.png",
       "thumb": "assets/memes/thumbs/25_trading_desk.webp",
