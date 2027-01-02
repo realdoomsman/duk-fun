@@ -1,6 +1,13 @@
 {
   "days": [
     {
+      "date": "2027-01-02",
+      "src": "assets/memes2/147_evolution.png",
+      "thumb": "assets/memes2/thumbs/147_evolution.webp",
+      "title": "peak evolution.",
+      "alt": "The march of progress, redrawn: a hunched stick figure stands up taller and taller, a man checks his phone, then the final, most evolved form is DUK lying flat on the floor."
+    },
+    {
       "date": "2027-01-01",
       "src": "assets/memes3/173_year_in_review.png",
       "thumb": "assets/memes3/thumbs/173_year_in_review.webp",

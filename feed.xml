@@ -6,12 +6,21 @@
     <atom:link href="https://duk.fun/feed.xml" rel="self" type="application/rss+xml"/>
     <description>new duk memes, clips, reaction gifs, comics and the duk of the day, as they land. just duk. $DUK</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://duk.fun/assets/icons/icon-192.png</url>
       <title>duk. fresh drops</title>
       <link>https://duk.fun/</link>
     </image>
+    <item>
+      <title>duk of the day, jan 2. peak evolution.</title>
+      <link>https://duk.fun/s/daily-2027-01-02.html</link>
+      <guid isPermaLink="true">https://duk.fun/s/daily-2027-01-02.html</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>duk of the day</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://duk.fun/assets/memes2/thumbs/147_evolution.webp&quot; alt=&quot;The march of progress, redrawn: a hunched stick figure stands up taller and taller, a man checks his phone, then the final, most evolved form is DUK lying flat on the floor.&quot;&gt;&lt;/p&gt;&lt;p&gt;The march of progress, redrawn: a hunched stick figure stands up taller and taller, a man checks his phone, then the final, most evolved form is DUK lying flat on the floor.&lt;/p&gt;</description>
+      <enclosure url="https://duk.fun/s/img/daily-2027-01-02.jpg" length="57871" type="image/jpeg"/>
+    </item>
     <item>
       <title>duk of the day, jan 1. year in review: ducked 365 times.</title>
       <link>https://duk.fun/s/daily-2027-01-01.html</link>
